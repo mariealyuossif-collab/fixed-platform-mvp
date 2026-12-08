@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>فيكسد (Fixed) | صيانة منزلية ذكية وقطع غيار أصلية</title>
+    <meta
+      name="description"
+      content="Fixed (فيكسد) — smart integrated home maintenance and genuine spare parts. AI photo diagnosis, exact ETA, 30–60 min merchant matching, transparent payments, and a real 1-week warranty."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css?v=3" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="skip">تخطي إلى المحتوى</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#hero">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 32 32" fill="none">
+              <rect width="32" height="32" rx="9" fill="currentColor" />
+              <path d="M10 17.2 14.2 21.5 22 12.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Fixed</strong>
+            <span class="brand-sub">فيكسد</span>
+          </span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a href="#diagnose" data-i18n="navDiagnose">التشخيص بالذكاء</a>
+          <a href="#flow" data-i18n="navFlow">كيف تعمل</a>
+          <a href="#warranty" data-i18n="navWarranty">الضمان</a>
+          <a href="#compare" data-i18n="navCompare">المقارنة</a>
+          <a href="#fixes-pay" data-i18n="navFixes">ماذا نصلح · دفع</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher" role="group" aria-label="Language">
+            <button type="button" data-lang="ar" class="is-active">العربية</button>
+            <button type="button" data-lang="en">English</button>
+            <button type="button" data-lang="mixed">Mixed</button>
+          </div>
+          <a class="btn btn-primary" href="#cta" data-i18n="ctaShort">ابدأ التشخيص</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+      <section id="hero" class="hero">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="dot"></span>
+              <span data-i18n="heroEyebrow">منصة صيانة منزلية متكاملة</span>
+            </p>
+            <h1 data-i18n-html="heroTitle">
+              فيكسد — تشخيص بالذكاء، وصول في موعد محدد، وقطع أصلية خلال
+              <span class="accent-text" dir="ltr">30–60</span> دقيقة
+            </h1>
+            <p class="lede" data-i18n="heroLede">
+              أنهِ العشوائية والتأخير والتلاعب بالأسعار. صوّر العطل، احصل على فني متخصص بموعد دقيق، وقطع غيار أصلية من أقرب تاجر — مع دفع شفاف وضمان أسبوع كامل.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#diagnose" data-i18n="ctaPrimary">جرّب التشخيص بالصورة</a>
+              <a class="btn btn-ghost" href="#flow" data-i18n="ctaSecondary">شاهد مسار الخدمة</a>
+              <a class="btn btn-ghost" href="#fixes-pay" data-i18n="ctaFixes">ماذا نصلح وكيف تدفع</a>
+            </div>
+            <ul class="hero-stats" aria-label="Platform highlights">
+              <li>
+                <strong>AI</strong>
+                <span data-i18n="stat1">تشخيص بصري</span>
+              </li>
+              <li>
+                <strong>ETA</strong>
+                <span data-i18n="stat2">موعد وصول دقيق</span>
+              </li>
+              <li>
+                <strong dir="ltr">30–60m</strong>
+                <span data-i18n="stat3">توصيل قطع أصلية</span>
+              </li>
+              <li>
+                <strong>7d</strong>
+                <span data-i18n="stat4">ضمان حقيقي</span>
+              </li>
+            </ul>
+          </div>
+
+          <aside class="hero-panel" aria-label="Live snapshot">
+            <div class="panel-top">
+              <span class="live-pill"><span></span> Live</span>
+              <span data-i18n="panelKicker">طلب صيانة جارٍ</span>
+            </div>
+            <div class="panel-row">
+              <div class="mini-icon washer" aria-hidden="true"></div>
+              <div>
+                <p class="panel-label" data-i18n="panelIssue">غسالة لا تدور</p>
+                <p class="panel-meta" data-i18n="panelMatch">مطابقة فني أجهزة منزلية</p>
+              </div>
+            </div>
+            <div class="eta-card">
+              <p data-i18n="panelEtaLabel">وصول الفني</p>
+              <p class="eta-time" id="heroEta">16:40</p>
+              <p class="eta-sub" data-i18n="panelEtaSub">موعد محدد — ليس تقديريًا</p>
+            </div>
+            <div class="panel-track">
+              <div class="track-item is-done">
+                <span></span>
+                <p data-i18n="track1">تشخيص الصورة</p>
+              </div>
+              <div class="track-item is-done">
+                <span></span>
+                <p data-i18n="track2">تعيين فني</p>
+              </div>
+              <div class="track-item is-active">
+                <span></span>
+                <p data-i18n="track3">مطابقة التاجر</p>
+              </div>
+              <div class="track-item">
+                <span></span>
+                <p data-i18n="track4">توصيل 30–60 د</p>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="problem" class="section problem">
+        <div class="container">
+          <p class="eyebrow" data-i18n="problemEyebrow">المشكلة</p>
+          <h2 data-i18n="problemTitle">الصيانة المنزلية اليوم تُدار بالعشوائية</h2>
+          <p class="section-intro" data-i18n="problemIntro">
+            فيكسد يلغي التأخير، التلاعب بالأسعار، غياب الثقة، والاحتيال — ووقت البحث الضائع عن قطع غيار أصلية.
+          </p>
+          <div class="pain-grid">
+            <article class="card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v6M12 16.5h.01" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3 data-i18n="pain1Title">عشوائية وتأخير</h3>
+              <p data-i18n="pain1Body">فني يأتي «بعد الظهر»… أو لا يأتي. لا موعد يمكنك تنظيم يومك عليه.</p>
+            </article>
+            <article class="card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M4 8h16M7 8V6a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M6 8l1.2 11h9.6L18 8" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+              </div>
+              <h3 data-i18n="pain2Title">تلاعب بالأسعار</h3>
+              <p data-i18n="pain2Body">سعر القطعة يتغير حسب من يسأل. لا شفافية، ولا مرجع للقطع الأصلية.</p>
+            </article>
+            <article class="card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3 4 7v5c0 5 3.4 8.4 8 9 4.6-.6 8-4 8-9V7l-8-4Z" stroke="currentColor" stroke-width="1.7"/><path d="M9.5 12.5 11 14l3.5-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3 data-i18n="pain3Title">ثقة مفقودة واحتيال</h3>
+              <p data-i18n="pain3Body">قطع مقلدة، دفع نقدي بلا إثبات، وضمان كلامي يختفي بعد المغادرة.</p>
+            </article>
+            <article class="card">
+              <div class="icon-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="6.5" stroke="currentColor" stroke-width="1.7"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+              </div>
+              <h3 data-i18n="pain4Title">بحث عن قطع أصلية</h3>
+              <p data-i18n="pain4Body">ساعات بين المحلات. الغسالة متوقفة، وأنت تبحث عن القطعة الصحيحة.</p>
+            </article>
+          </div>
+          <p class="audience-line" data-i18n-html="audienceLine">
+            للجمهور: العائلات، الأسر، المستأجرون، و<strong>الطلاب المغتربون</strong> في المدن والمجتمعات السكنية الجديدة.
+          </p>
+        </div>
+      </section>
+
+      <section id="diagnose" class="section diagnose">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="diagEyebrow">تجربة تفاعلية</p>
+            <h2 data-i18n="diagTitle">تشخيص العطل بالذكاء الاصطناعي</h2>
+            <p class="section-intro" data-i18n="diagIntro">
+              افتح التطبيق، صوّر العطل، وارفع الصورة. النموذج يشخص المشكلة ويوجهك للخطوات الصحيحة أو للفني المتخصص — مع موعد وصول محدد.
+            </p>
+          </div>
+
+          <div class="diag-layout">
+            <div class="diag-stage card">
+              <div class="diag-toolbar">
+                <p data-i18n="diagPick">اختر نوع العطل أو ارفع صورة</p>
+                <label class="upload-btn">
+                  <input id="faultUpload" type="file" accept="image/*" />
+                  <span data-i18n="diagUpload">رفع صورة</span>
+                </label>
+              </div>
+              <div class="sample-grid" role="list">
+                <button type="button" class="sample is-selected" data-issue="washer" role="listitem">
+                  <span class="sample-visual washer"></span>
+                  <span data-i18n="sampleWasher">غسالة</span>
+                </button>
+                <button type="button" class="sample" data-issue="plumbing" role="listitem">
+                  <span class="sample-visual plumbing"></span>
+                  <span data-i18n="samplePlumbing">سباكة</span>
+                </button>
+                <button type="button" class="sample" data-issue="electrical" role="listitem">
+                  <span class="sample-visual electrical"></span>
+                  <span data-i18n="sampleElectrical">كهرباء</span>
+                </button>
+              </div>
+              <div class="preview-frame" id="previewFrame">
+                <div class="scan-line" hidden></div>
+                <img id="previewImage" alt="" hidden />
+                <div class="preview-placeholder" id="previewPlaceholder">
+                  <p data-i18n="previewHint">معاينة الصورة ستظهر هنا</p>
+                </div>
+              </div>
+              <button type="button" class="btn btn-primary btn-full" id="runDiagnosis" data-i18n="runDiag">
+                تحليل الصورة
+              </button>
+            </div>
+
+            <div class="diag-result card" id="diagResult" aria-live="polite">
+              <div class="result-idle" id="resultIdle">
+                <div class="ai-orb" aria-hidden="true"></div>
+                <h3 data-i18n="resultIdleTitle">جاهز للتشخيص</h3>
+                <p data-i18n="resultIdleBody">اختر عينة أو ارفع صورة ثم اضغط تحليل الصورة لمحاكاة النموذج.</p>
+              </div>
+              <div class="result-busy" id="resultBusy" hidden>
+                <div class="ai-orb spinning" aria-hidden="true"></div>
+                <h3 data-i18n="resultBusyTitle">جارٍ تحليل العطل…</h3>
+                <p data-i18n="resultBusyBody">قراءة بصرية للأعطال الشائعة ومطابقة الفني المناسب.</p>
+              </div>
+              <div class="result-done" id="resultDone" hidden>
+                <p class="confidence"><span id="confidenceValue">94%</span> <span data-i18n="confidence">ثقة النموذج</span></p>
+                <h3 id="diagIssueTitle"></h3>
+                <p class="diag-copy" id="diagIssueBody"></p>
+                <dl class="result-meta">
+                  <div>
+                    <dt data-i18n="recTech">الفني الموصى به</dt>
+                    <dd id="diagTech"></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="exactEta">موعد الوصول المحدد</dt>
+                    <dd id="diagEta"></dd>
+                  </div>
+                  <div>
+                    <dt data-i18n="nextStep">الخطوة التالية</dt>
+                    <dd id="diagNext"></dd>
+                  </div>
+                </dl>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="flow" class="section flow">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="flowEyebrow">من التشخيص حتى الدفع</p>
+            <h2 data-i18n="flowTitle">مطابقة التجار خلال 30–60 دقيقة ودفع شفاف</h2>
+            <p class="section-intro" data-i18n="flowIntro">
+              يصل الفني، يطلب القطعة من واجهته، والذكاء الاصطناعي يطابق أقرب وأفضل تاجر مسجّل حسب السعر والضمان. المندوب يوصل القطعة الأصلية للموقع خلال 30 إلى 60 دقيقة.
+            </p>
+          </div>
+
+          <div class="flow-layout">
+            <ol class="flow-nav" id="flowNav">
+              <li><button type="button" class="is-active" data-step="0"><span>01</span><span data-i18n="flowNav1">وصول الفني</span></button></li>
+              <li><button type="button" data-step="1"><span>02</span><span data-i18n="flowNav2">طلب القطعة</span></button></li>
+              <li><button type="button" data-step="2"><span>03</span><span data-i18n="flowNav3">مطابقة التاجر</span></button></li>
+              <li><button type="button" data-step="3"><span>04</span><span data-i18n="flowNav4">توصيل 30–60 د</span></button></li>
+              <li><button type="button" data-step="4"><span>05</span><span data-i18n="flowNav5">الدفع الشفاف</span></button></li>
+            </ol>
+
+            <div class="flow-stage card" id="flowStage">
+              <article class="flow-pane is-active" data-pane="0">
+                <h3 data-i18n="pane1Title">الفني يصل في الموعد المحدد</h3>
+                <p data-i18n="pane1Body">المنصة تعلن وقت وصول دقيق للفني والمندوب حتى تنظّم يومك — بدون «هنوصلك قريب».</p>
+                <div class="eta-split">
+                  <div>
+                    <p data-i18n="techEta">وصول الفني</p>
+                    <strong id="flowTechEta">16:40</strong>
+                  </div>
+                  <div>
+                    <p data-i18n="courierEta">وصول المندوب</p>
+                    <strong id="flowCourierEta">17:18</strong>
+                  </div>
+                </div>
+              </article>
+              <article class="flow-pane" data-pane="1">
+                <h3 data-i18n="pane2Title">طلب القطعة من واجهة الفني</h3>
+                <p data-i18n="pane2Body">بعد الفحص الميداني يطلب الفني القطعة المطلوبة من تطبيقه. لا بحث يدوي في السوق، ولا سعر شفهي.</p>
+                <div class="part-chip">
+                  <span data-i18n="partName">محمل غسالة أصلي · 6204</span>
+                  <span class="tag" data-i18n="genuineTag">أصلي</span>
+                </div>
+              </article>
+              <article class="flow-pane" data-pane="2">
+                <h3 data-i18n="pane3Title">مطابقة ذكية للتجار المسجّلين</h3>
+                <p data-i18n="pane3Body">الذكاء الاصطناعي يختار أقرب وأفضل تاجر حسب السعر والضمان — تلقائيًا.</p>
+                <ul class="merchant-list">
+                  <li class="is-best">
+                    <div>
+                      <strong data-i18n="merchant1">SpareHub — المهندسين</strong>
+                      <span data-i18n="merchant1Meta">ضمان قطعة 90 يوم · 1.8 كم</span>
+                    </div>
+                    <em>420 EGP</em>
+                  </li>
+                  <li>
+                    <div>
+                      <strong data-i18n="merchant2">أصل بارتس — الدقي</strong>
+                      <span data-i18n="merchant2Meta">ضمان 30 يوم · 4.1 كم</span>
+                    </div>
+                    <em>455 EGP</em>
+                  </li>
+                </ul>
+              </article>
+              <article class="flow-pane" data-pane="3">
+                <h3 data-i18n="pane4Title">مندوب يوصل القطعة للموقع</h3>
+                <p data-i18n="pane4Body">القطعة الأصلية تصل إلى موقع الإصلاح خلال 30 إلى 60 دقيقة. الفني يبقى، والعميل لا يغادر المنزل.</p>
+                <div class="delivery-meter" aria-hidden="true">
+                  <span>30</span>
+                  <div class="meter"><i></i></div>
+                  <span>60 min</span>
+                </div>
+              </article>
+              <article class="flow-pane" data-pane="4">
+                <h3 data-i18n="pane5Title">دفع إلكتروني أو نقد بإيصال مصوّر</h3>
+                <p data-i18n="pane5Body">الدفع إلكتروني بالكامل عبر فودافون كاش أو إنستاباي. النقد مسموح فقط إذا رفع الفني صورة الإيصال والمبلغ على المنصة.</p>
+                <div class="pay-options" id="payOptions">
+                  <button type="button" class="pay-opt is-active" data-pay="vf">
+                    <strong>Vodafone Cash</strong>
+                    <span data-i18n="payVf">تحويل إلكتروني فوري</span>
+                  </button>
+                  <button type="button" class="pay-opt" data-pay="insta">
+                    <strong>InstaPay</strong>
+                    <span data-i18n="payInsta">تسوية فورية داخل التطبيق</span>
+                  </button>
+                  <button type="button" class="pay-opt" data-pay="cash">
+                    <strong data-i18n="payCashTitle">نقد بشرط الإيصال</strong>
+                    <span data-i18n="payCash">صورة الإيصال + المبلغ إلزاميان</span>
+                  </button>
+                </div>
+                <p class="pay-note" id="payNote"></p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="warranty" class="section warranty">
+        <div class="container warranty-grid">
+          <div>
+            <p class="eyebrow" data-i18n="warEyebrow">ضمان أسبوع كامل</p>
+            <h2 data-i18n="warTitle">إن عاد نفس العطل… نصلحه مجانًا على حساب المنصة</h2>
+            <p class="section-intro" data-i18n="warIntro">
+              ضمان 7 أيام بعد الإصلاح. إذا تكرر نفس العطل بناءً على تقييم العميل، يُصلح مجانًا. أي عطل جديد يُفتح كطلب منفصل.
+            </p>
+            <ul class="check-list">
+              <li data-i18n="war1">7 أيام تغطية كاملة بعد إغلاق الطلب</li>
+              <li data-i18n="war2">نفس العطل = إصلاح مجاني على حساب فيكسد</li>
+              <li data-i18n="war3">عطل جديد = طلب جديد بمسار تشخيص مستقل</li>
+              <li data-i18n="war4">التقييم داخل التطبيق هو مرجع الضمان</li>
+            </ul>
+          </div>
+          <div class="warranty-card card">
+            <p class="war-kicker" data-i18n="warCardKicker">سياسة واضحة</p>
+            <div class="war-days">
+              <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span><span>6</span><span class="is-end">7</span>
+            </div>
+            <p data-i18n="warCardBody">نافذة الضمان تبدأ لحظة إتمام الإصلاح وتنتهي في اليوم السابع. لا وعود شفهية — القرار موثّق على المنصة.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="compare" class="section compare">
+        <div class="container">
+          <p class="eyebrow" data-i18n="cmpEyebrow">الميزة التنافسية</p>
+          <h2 data-i18n="cmpTitle">فيكسد مقابل الصيانة التقليدية</h2>
+          <div class="compare-table" role="table">
+            <div class="cmp-head" role="row">
+              <div role="columnheader" data-i18n="cmpCol">البند</div>
+              <div role="columnheader">Fixed · فيكسد</div>
+              <div role="columnheader" data-i18n="cmpTrad">الصيانة التقليدية</div>
+            </div>
+            <div class="cmp-row" role="row">
+              <div data-i18n="cmpR1">التشخيص</div>
+              <div class="is-win" data-i18n="cmpR1F">تشخيص بصري بالذكاء الاصطناعي</div>
+              <div data-i18n="cmpR1T">تخمين شفهي أو تجربة وخطأ</div>
+            </div>
+            <div class="cmp-row" role="row">
+              <div data-i18n="cmpR2">الوصول</div>
+              <div class="is-win" data-i18n="cmpR2F">موعد محدد للفني والمندوب</div>
+              <div data-i18n="cmpR2T">«هنوصلك بعد شوية»</div>
+            </div>
+            <div class="cmp-row" role="row">
+              <div data-i18n="cmpR3">قطع الغيار</div>
+              <div class="is-win" data-i18n="cmpR3F">مطابقة تجار + توصيل 30–60 دقيقة</div>
+              <div data-i18n="cmpR3T">بحث يدوي وقطع غير مضمونة</div>
+            </div>
+            <div class="cmp-row" role="row">
+              <div data-i18n="cmpR4">الدفع</div>
+              <div class="is-win" data-i18n="cmpR4F">فودافون كاش / إنستاباي / إيصال مصوّر</div>
+              <div data-i18n="cmpR4T">نقد بلا أثر</div>
+            </div>
+            <div class="cmp-row" role="row">
+              <div data-i18n="cmpR5">الضمان</div>
+              <div class="is-win" data-i18n="cmpR5F">7 أيام حقيقية على حساب المنصة</div>
+              <div data-i18n="cmpR5T">وعد كلامي بعد المغادرة</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="fixes-pay" class="section fixes-pay">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="fixesEyebrow">القيمة · المسؤولية · الدفع</p>
+            <h2 data-i18n="fixesTitle">ماذا نصلح، من يصلح العطل، وكيف تدفع</h2>
+            <p class="section-intro" data-i18n="fixesIntro">
+              فيكسد تحل مشكلة الصيانة العشوائية — من التشخيص الذكي إلى الفني المعتمد، مروراً بقطع الغيار الأصلية والتوصيل السريع والدفع الموثق.
+            </p>
+          </div>
+
+          <div class="value-scope grid-two">
+            <div class="card">
+              <h3 data-i18n="valueTitle">القيمة التي يضيفها فيكسد ونطاق الإصلاح</h3>
+              <p data-i18n="valueBody">
+                فيكسد تزيل العشوائية والتأخير والتلاعب بالأسعار والاحتيال، وتوفّر قطع غيار أصلية مع ضمان أسبوع كامل. على عكس الإصلاحيين العشوائيين، كل خطوة موثقة على المنصة.
+              </p>
+              <ul class="scope-list">
+                <li data-i18n="scopeWasher">الأجهزة المنزلية (مثل الغسالات، الثلاجات، المجففات)</li>
+                <li data-i18n="scopePlumbing">أعمال السباكة المنزلية (تسريبات، مواسير، مغاسل، دورات مياه)</li>
+                <li data-i18n="scopeElectrical">الأعمال الكهربائية المنزلية (مفاتيح، مقابس، إضاءة، أجهزة)</li>
+                <li data-i18n="scopeGeneral">الإصلاحات المنزلية التقنية العامة</li>
+                <li class="scope-excluded" data-i18n="scopeExcluded">لا تشمل الإنشاءات الثقيلة أو أعمال البناء الإنشائي</li>
+              </ul>
+            </div>
+
+            <div class="fault-engine card">
+              <h3 data-i18n="engineTitle">محرك المسؤولية: من العطل إلى الإصلاح</h3>
+              <div class="fault-picker">
+                <label data-i18n="enginePick">اختر أو اكتب العطل:</label>
+                <input type="text" id="faultSearch" placeholder="مثال: الغسالة لا تدور، تسريب مياه، شرر في المقبس..." data-i18n="enginePlaceholder" />
+                <div class="fault-chips" role="list">
+                  <button type="button" class="fault-chip is-selected" data-fault="washer" role="listitem" data-i18n="faultWasher">غسالة لا تدور</button>
+                  <button type="button" class="fault-chip" data-fault="plumbing" role="listitem" data-i18n="faultPlumbing">تسريب مياه تحت الحوض</button>
+                  <button type="button" class="fault-chip" data-fault="electrical" role="listitem" data-i18n="faultElectrical">شرر في مقبس كهرباء</button>
+                </div>
+              </div>
+              <div class="fault-result" id="faultResult" aria-live="polite">
+                <div class="step-row">
+                  <div class="step-badge">1</div>
+                  <div>
+                    <strong data-i18n="step1Title">التشخيص بالذكاء الاصطناعي</strong>
+                    <span id="step1Body"></span>
+                  </div>
+                </div>
+                <div class="step-row">
+                  <div class="step-badge">2</div>
+                  <div>
+                    <strong data-i18n="step2Title">فني معتمد متخصص</strong>
+                    <span id="step2Body"></span>
+                  </div>
+                </div>
+                <div class="step-row">
+                  <div class="step-badge">3</div>
+                  <div>
+                    <strong data-i18n="step3Title">مطابقة القطعة والتاجر</strong>
+                    <span id="step3Body"></span>
+                  </div>
+                </div>
+                <div class="step-row">
+                  <div class="step-badge">4</div>
+                  <div>
+                    <strong data-i18n="step4Title">توصيل 30–60 دقيقة وموعد محدد</strong>
+                    <span id="step4Body"></span>
+                  </div>
+                </div>
+                <div class="step-row">
+                  <div class="step-badge">5</div>
+                  <div>
+                    <strong data-i18n="step5Title">ضمان أسبوع إذا عاد نفس العطل</strong>
+                    <span id="step5Body"></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pay-methods card">
+            <h3 data-i18n="payTitle">طرق الدفع الشفافة</h3>
+            <p data-i18n="payIntro">
+              الدفع موثق وآمن. النقد مقيد بشرط توثيق الإيصال والمبلغ على المنصة قبل إغلاق الطلب.
+            </p>
+            <div class="pay-grid">
+              <div class="pay-card pay-card-vf" data-pay="vf" role="button" tabindex="0" aria-pressed="false">
+                <strong>Vodafone Cash</strong>
+                <span data-i18n="payVfShort">تحويل إلكتروني فوري وموثق</span>
+                <span class="pay-hint" data-i18n="payHintVf">حوّل المبلغ إلى 010XXXXXXXX وأرسل الإيصال للتأكد.</span>
+              </div>
+              <div class="pay-card pay-card-insta" data-pay="insta" role="button" tabindex="0" aria-pressed="false">
+                <strong>InstaPay</strong>
+                <span data-i18n="payInstaShort">تسوية فورية داخل التطبيق</span>
+                <span class="pay-hint" data-i18n="payHintInsta">أدخل رقم الجوال المسجل في فيكسد وأكمل الدفع في التطبيق.</span>
+              </div>
+              <div class="pay-card pay-card-cash" data-pay="cash" role="button" tabindex="0" aria-pressed="false">
+                <strong data-i18n="payCashTitleShort">نقداً بشرط الإيصال</strong>
+                <span data-i18n="payCashShort">يرفع الفني صورة الإيصال والمبلغ على المنصة قبل إغلاق الطلب</span>
+                <span class="pay-hint" data-i18n="payHintCash">إيصال مصوّر + المبلغ إلزاميان قبل إغلاق الطلب.</span>
+              </div>
+            </div>
+
+            <!-- Receipt Verification Panel -->
+            <div class="receipt-panel" id="receiptPanel" hidden>
+              <div class="receipt-header">
+                <h4 data-i18n="receiptTitle">توثيق الإيصال والدفع</h4>
+                <span class="receipt-status" id="receiptStatus" data-i18n="receiptStatusPending">في انتظار الإيصال · Pending receipt</span>
+              </div>
+              <div class="receipt-body">
+                <div class="receipt-actions">
+                  <button type="button" id="receiptUploadBtn" class="receipt-btn" aria-label="رفع إيصال من الجهاز">
+                    📁 <span data-i18n="receiptUpload">رفع إيصال من الجهاز</span>
+                  </button>
+                  <button type="button" id="receiptCameraBtn" class="receipt-btn" aria-label="تصوير الإيصال بالكاميرا">
+                    📷 <span data-i18n="receiptCamera">تصوير الإيصال</span>
+                  </button>
+                  <input type="file" id="receiptFileInput" accept="image/*" hidden />
+                </div>
+                <div class="receipt-amount">
+                  <label data-i18n="receiptAmountLabel">المبلغ المدفوع (EGP)</label>
+                  <input type="number" id="receiptAmount" placeholder="0.00" min="0" step="0.01" />
+                </div>
+                <div class="receipt-preview" id="receiptPreview" hidden>
+                  <img id="receiptPreviewImg" alt="" />
+                  <button type="button" id="receiptRemoveBtn" class="receipt-remove" aria-label="إزالة الإيصال" data-i18n="receiptRemove">×</button>
+                </div>
+              </div>
+              <div class="receipt-footer">
+                <button type="button" id="receiptConfirmBtn" class="receipt-confirm" disabled>
+                  <span data-i18n="receiptConfirm">تأكيد الإيصال والدفع</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="guided-check" class="section guided-check">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="guidedEyebrow">فحص موجه · Guided check</p>
+            <h2 data-i18n="guidedTitle">إصلاح ذاتي أم فني معتمد؟</h2>
+            <p class="section-intro" data-i18n="guidedIntro">
+              اختر نوع العطل لمعرفة خطوات الفحص الأولية الآمنة، ومتى يتم توجيه فني فيكسد المعتمد مع قطعة أصلية وضمان أسبوع.
+            </p>
+          </div>
+
+          <div class="issue-tabs" role="tablist" aria-label="اختر نوع العطل">
+            <button type="button" class="issue-tab is-active" data-issue="washer" role="tab" data-i18n="issueWasher">غسالة</button>
+            <button type="button" class="issue-tab" data-issue="plumbing" role="tab" data-i18n="issuePlumbing">سباكة</button>
+            <button type="button" class="issue-tab" data-issue="electrical" role="tab" data-i18n="issueElectrical">كهرباء</button>
+          </div>
+
+          <div class="issue-panel is-active" data-issue="washer">
+            <h3 data-issue-title></h3>
+            <div class="diy-vs-tech">
+              <div class="col diy-col">
+                <h3 data-i18n="diyChecks">خطوات فحص أولية آمنة</h3>
+                <ul class="check-list diy" id="diy-washer"></ul>
+              </div>
+              <div class="col tech-col">
+                <h3 data-i18n="callTech">متى تستدعي فني فيكسد</h3>
+                <ul class="check-list tech" id="tech-washer"></ul>
+              </div>
+            </div>
+            <div class="safety-box">
+              <strong data-i18n="safetyTitle">حدود السلامة:</strong>
+              <span data-safety></span>
+            </div>
+            <div class="tech-cta">
+              <a class="btn btn-primary" href="#diagnose" data-i18n="bookTech">احجز فنيًا مع قطعة أصلية وضمان أسبوع</a>
+            </div>
+          </div>
+
+          <div class="issue-panel" data-issue="plumbing">
+            <h3 data-issue-title></h3>
+            <div class="diy-vs-tech">
+              <div class="col diy-col">
+                <h3 data-i18n="diyChecks">خطوات فحص أولية آمنة</h3>
+                <ul class="check-list diy" id="diy-plumbing"></ul>
+              </div>
+              <div class="col tech-col">
+                <h3 data-i18n="callTech">متى تستدعي فني فيكسد</h3>
+                <ul class="check-list tech" id="tech-plumbing"></ul>
+              </div>
+            </div>
+            <div class="safety-box">
+              <strong data-i18n="safetyTitle">حدود السلامة:</strong>
+              <span data-safety></span>
+            </div>
+            <div class="tech-cta">
+              <a class="btn btn-primary" href="#diagnose" data-i18n="bookTech">احجز فنيًا مع قطعة أصلية وضمان أسبوع</a>
+            </div>
+          </div>
+
+          <div class="issue-panel" data-issue="electrical">
+            <h3 data-issue-title></h3>
+            <div class="diy-vs-tech">
+              <div class="col diy-col">
+                <h3 data-i18n="diyChecks">خطوات فحص أولية آمنة</h3>
+                <ul class="check-list diy" id="diy-electrical"></ul>
+              </div>
+              <div class="col tech-col">
+                <h3 data-i18n="callTech">متى تستدعي فني فيكسد</h3>
+                <ul class="check-list tech" id="tech-electrical"></ul>
+              </div>
+            </div>
+            <div class="safety-box">
+              <strong data-i18n="safetyTitle">حدود السلامة:</strong>
+              <span data-safety></span>
+            </div>
+            <div class="tech-cta">
+              <a class="btn btn-primary" href="#diagnose" data-i18n="bookTech">احجز فنيًا مع قطعة أصلية وضمان أسبوع</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="container">
+          <div class="section-head">
+            <p class="eyebrow" data-i18n="contactEyebrow">تواصل معنا</p>
+            <h2 data-i18n="contactTitle">تواصل مباشرة مع فريق فيكسد</h2>
+            <p class="section-intro" data-i18n="contactIntro">
+              لديك استفسار أو رغبة في بدء طلب خدمة؟ أرسل بياناتك وسنرد عليك في أقرب وقت.
+            </p>
+          </div>
+
+          <div class="contact-layout">
+            <form id="contactForm" class="contact-form card" novalidate>
+              <div class="form-group">
+                <label data-i18n="labelName">الاسم الكامل</label>
+                <input type="text" id="contactName" placeholder="أحمد محمد" required />
+              </div>
+              <div class="form-group">
+                <label data-i18n="labelPhone">رقم الجوال للتواصل</label>
+                <input type="tel" id="contactPhone" placeholder="+20 100 000 0000" required />
+              </div>
+              <div class="form-group">
+                <label data-i18n="labelType">نوع العطل أو الاستفسار</label>
+                <select id="contactType" required>
+                  <option value="" disabled selected data-i18n="optSelect">اختر نوعاً...</option>
+                  <option value="washer" data-i18n="optWasher">غسالة / أجهزة منزلية</option>
+                  <option value="plumbing" data-i18n="optPlumbing">سباكة</option>
+                  <option value="electrical" data-i18n="optElectrical">كهرباء</option>
+                  <option value="general" data-i18n="optGeneral">استفسار عام / آخر</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label data-i18n="labelMessage">الرسالة أو وصف العطل</label>
+                <textarea id="contactMessage" rows="4" required></textarea>
+              </div>
+              <div class="form-group">
+                <label data-i18n="labelPhoto">صورة اختيارية للعطل</label>
+                <input type="file" id="contactPhoto" accept="image/*" />
+                <p class="form-hint" data-i18n="hintPhoto">تساعد في تشخيص العطل قبل الزيارة.</p>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full" id="contactSubmit" data-i18n="btnSubmit">إرسال الاستفسار</button>
+            </form>
+
+            <div id="contactConfirmation" class="confirmation card hidden">
+              <div class="confirm-icon" aria-hidden="true">✓</div>
+              <h3 data-i18n="confirmTitle">تم إرسال استفسارك بنجاح</h3>
+              <p data-i18n="confirmBody">
+                سنتواصل معك عبر الجوال الذي أدخلته في أقرب وقت لتحديد الموعد وتفاصيل الخدمة.
+              </p>
+              <div class="confirm-actions">
+                <button type="button" class="btn btn-ghost" id="contactToChat" data-i18n="btnToChat">افتح دردشة فيكسد</button>
+                <button type="button" class="btn btn-ghost" id="contactToGuided" data-i18n="btnToGuided">انتقل إلى الفحص الموجه</button>
+                <a class="btn btn-primary" href="#diagnose" data-i18n="btnToService">ابدأ طلب خدمة جديد</a>
+              </div>
+            </div>
+
+            <div class="contact-quick card">
+              <h3 data-i18n="quickTitle">مسارات تواصل سريعة</h3>
+              <div class="quick-actions">
+                <button type="button" class="quick-act" id="quickChat" data-i18n="actChat">فتح دردشة "اسأل فيكسد"</button>
+                <button type="button" class="quick-act" id="quickGuided" data-i18n="actGuided">الانتقال إلى الفحص الموجه</button>
+                <button type="button" class="quick-act btn-primary" id="quickService" data-i18n="actService">بدء طلب خدمة عبر التشخيص</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="cta" class="section cta">
+        <div class="container cta-box">
+          <h2 data-i18n="ctaTitle">جاهز لصيانة بلا عشوائية؟</h2>
+          <p data-i18n="ctaBody">صوّر العطل، احصل على فني بموعد دقيق، وقطعة أصلية خلال ساعة — مع ضمان أسبوع.</p>
+          <a class="btn btn-primary" href="#diagnose" data-i18n="ctaFinal">ابدأ محاكاة التشخيص</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p><strong>Fixed</strong> · فيكسد</p>
+        <p data-i18n="footerCopy">صيانة منزلية ذكية · قطع غيار أصلية · ضمان أسبوع</p>
+      </div>
+    </footer>
+
+    <div class="chat-widget" aria-label="دردشة فيكسد">
+      <button type="button" id="chatToggle" class="chat-toggle" aria-label="فتح دردشة فيكسد" title="اسأل فيكسد | Ask Fixed">
+        <svg class="chat-toggle-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M3 3h18v18H3V3zm12 2h2v2h-2z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="#fff"/>
+          <path d="M19 3v2h2M3 21h2v2" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <path d="M15 15l-1-1" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        </svg>
+      </button>
+      <div class="chat-panel" id="chatPanel" role="dialog" aria-modal="true" aria-labelledby="chatTitle">
+        <div class="chat-header">
+          <h3 id="chatTitle" data-i18n="chatTitle">اسأل فيكسد</h3>
+          <p style="margin:0;font-size:0.78rem;color:var(--color-muted);" data-i18n="chatSub">مساعدك الذكي للصيانة المنزلية</p>
+          <button type="button" id="chatSpeaker" class="chat-speaker" aria-label="تشغيل الصوت" title="تشغيل الصوت" aria-pressed="false">🔊</button>
+          <button type="button" id="chatClose" class="chat-close" aria-label="إغلاق الدردشة">×</button>
+        </div>
+        <div class="chat-messages" id="chatMessages"></div>
+        <!-- Compact quick-chips strip (pill tags, slim vertical space) -->
+        <div class="quick-chips" aria-label="Quick topics">
+          <button type="button" class="quick-chip" data-i18n="chatQuick1">التشخيص بالصورة</button>
+          <button type="button" class="quick-chip" data-i18n="chatQuick2">توصيل قطع غيار أصلية 30–60 دقيقة</button>
+          <button type="button" class="quick-chip" data-i18n="chatQuick3">طرق الدفع (فودافون كاش / إنستاباي / إيصال)</button>
+          <button type="button" class="quick-chip" data-i18n="chatQuick4">ضمان أسبوع كامل</button>
+          <button type="button" class="quick-chip" data-i18n="chatQuick5">التواصل مع الفريق / Contact us</button>
+          <button type="button" class="quick-chip" data-i18n="chatQuick6">الفحص الموجه / Guided check</button>
+        </div>
+
+        <!-- Request Summary modal -->
+        <div class="summary-modal" id="summaryModal" hidden role="dialog" aria-modal="true" aria-labelledby="summaryTitle">
+          <div class="summary-header">
+            <h3 id="summaryTitle" data-i18n="summaryTitle">ملخص الطلب · Request Summary</h3>
+            <button type="button" id="summaryClose" class="summary-close" aria-label="إغلاق" data-i18n="summaryClose">×</button>
+          </div>
+          <div class="summary-body">
+            <div class="summary-row">
+              <strong data-i18n="summaryFault">نوع العطل / Fault:</strong>
+              <span id="summaryFaultValue" data-i18n="summaryFaultNone">غير محدد / None</span>
+            </div>
+            <div class="summary-row">
+              <strong data-i18n="summaryAttachments">المرفقات / Attachments:</strong>
+              <span id="summaryAttachmentsValue">0</span>
+            </div>
+            <div class="summary-row">
+              <strong data-i18n="summaryPayment">طريقة الدفع / Payment:</strong>
+              <span id="summaryPaymentValue" data-i18n="summaryPaymentNone">غير محددة / None</span>
+            </div>
+            <div class="summary-row">
+              <strong data-i18n="summaryReceipt">توثيق الإيصال / Receipt:</strong>
+              <span id="summaryReceiptValue" data-i18n="summaryReceiptPending">معلق / Pending</span>
+            </div>
+            <div class="summary-text" id="summaryText"></div>
+          </div>
+          <div class="summary-actions">
+            <button type="button" id="summaryCopyBtn" class="btn btn-ghost" data-i18n="summaryCopy">نسخ الملخص / Copy Summary</button>
+            <button type="button" id="summaryFillContactBtn" class="btn btn-primary" data-i18n="summaryFillContact">تعبئة نموذج الاتصال / Fill Contact Form</button>
+          </div>
+        </div>
+
+        <!-- Camera overlay panel -->
+        <div class="camera-panel" id="cameraPanel" role="dialog" aria-modal="true" aria-labelledby="cameraTitle" hidden>
+          <div class="camera-header">
+            <h3 id="cameraTitle" data-i18n="chatCamera">الكاميرا</h3>
+            <button type="button" id="cameraCloseBtn" class="camera-close" data-i18n="chatCloseCamera">إغلاق الكاميرا</button>
+          </div>
+          <div class="camera-preview-wrap">
+            <video id="cameraVideo" autoplay playsinline muted></video>
+            <canvas id="cameraCanvas" hidden></canvas>
+            <div class="camera-overlay-indicator" id="cameraRecordingIndicator" hidden>جارٍ التقاط الصورة...</div>
+          </div>
+          <div class="camera-controls">
+            <button type="button" id="cameraSwitchBtn" class="camera-switch" data-i18n="chatSwitchCamera">تبديل الكاميرا</button>
+            <button type="button" id="cameraCaptureBtn" class="camera-capture" data-i18n="chatCapture">التقاط صورة</button>
+            <button type="button" id="cameraClosePanelBtn" class="camera-close-panel" data-i18n="chatCloseCamera">إغلاق الكاميرا</button>
+          </div>
+          <p class="camera-hint" id="cameraHint" data-i18n="chatCameraUnsupported">الكاميرا غير مدعومة في هذا المتصفح.</p>
+        </div>
+
+        <div class="chat-input">
+          <!-- Attachment previews row (full width, shown when attachments exist) -->
+          <div class="chat-attachments" id="chatAttachments" hidden></div>
+          <div class="chat-compose">
+            <button type="button" id="chatMic" class="chat-mic" aria-label="التحدث بالصوت" title="التحدث بالصوت">🎤</button>
+            <button type="button" id="chatCameraBtn" class="chat-camera" aria-label="الكاميرا" title="الكاميرا">📷</button>
+            <button type="button" id="chatUpload" class="chat-upload" aria-label="رفع ملف أو صورة من الجهاز" title="رفع ملف أو صورة">📎</button>
+            <input type="file" id="chatFileInput" accept="image/*,.pdf" multiple hidden />
+            <input type="text" id="chatInput" placeholder="اكتب سؤالك..." data-i18n="chatPlaceholder" />
+            <button type="button" id="chatSend" aria-label="إرسال">→</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>
